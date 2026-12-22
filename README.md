@@ -11,20 +11,26 @@
 <p align="center">
   <a href="https://debate-iq.easy-snow-7847.chatgpt.site/"><strong>Visit the website</strong></a> &nbsp; · &nbsp;
   <a href="https://debate-iq.easy-snow-7847.chatgpt.site/#practice">Try a drill</a> &nbsp; · &nbsp;
-  <a href="https://debate-iq.easy-snow-7847.chatgpt.site/Debate-IQ.zip"><strong>Download v2.0.0</strong></a>
+  <a href="https://debate-iq.easy-snow-7847.chatgpt.site/Debate-IQ-2.1.0.zip"><strong>Download v2.1.0</strong></a>
 </p>
+
+## Spring 2027 is here
+
+Choose from **20 Spring 2027** and **30 Fall 2026** Texas Forensic Association items. [Browse the new docket](https://debate-iq.easy-snow-7847.chatgpt.site/#docket) or [read the Spring briefs on GitHub](SPRING-2027.md). Each brief credits the submitting school and gives the PDF page, the proposal, both sides and questions to practice.
 
 ## Take the floor
 
-Start with a question from the 2026 Texas Forensic Association docket. On the F.I.L.E. Act, the affirmative wants to cap the cost of borrowing. A good opponent will ask what happens to people who can no longer qualify for a loan.
+[Try Spring #8](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=8#practice). You support the F.L.O.C.K. Act, which would prohibit automated license plate readers nationwide. You have 30 seconds.
 
-> If lenders leave, who lends instead?
+> Why ban a search for one missing child’s car?
 
-Answer in two sentences. In ChatGPT, Debate IQ uses your answer to choose the next question. The website also has a standalone practice drill you can use before installing.
+Answer in two sentences. Now [switch to Spring #16](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=16#practice). This proposal has a warrant exception for a specific vehicle or plate. Which part of your first answer still works?
+
+The browser drill uses prepared questions and requires no installation. In ChatGPT, Debate IQ uses your answer to choose the next question.
 
 ## Install the ChatGPT plugin
 
-1. Download [Debate-IQ.zip](https://debate-iq.easy-snow-7847.chatgpt.site/Debate-IQ.zip) and leave it zipped.
+1. Download [Debate-IQ-2.1.0.zip](https://debate-iq.easy-snow-7847.chatgpt.site/Debate-IQ-2.1.0.zip) and leave it zipped.
 2. Open [Plugins](https://chatgpt.com/plugins) in ChatGPT on the web. Select **Add ZIP file** if your account supports it.
 3. Choose the downloaded file. Open Debate IQ and try a prompt below.
 
@@ -34,10 +40,10 @@ This is a direct download. Use the plugin file linked above, since GitHub’s so
 
 | Goal | Try saying |
 | :--- | :--- |
-| Understand a bill | Explain #10 and the difference between the two 20 MW thresholds. |
-| Give a late speech | Prep #19 affirmative. My teammate covered housing supply. What can I add on financing? |
-| Handle questions | Grill me on #26 as first negative under NSDA procedure. Ask one question at a time. |
-| Check evidence | Review my #29 speech against the actual bill. Flag unsupported claims. |
+| Understand a bill | Compare Spring #8 and #16. What could police still do under each? |
+| Give a late speech | Prep Spring #19 affirmative. My teammate covered ownership. What can I add on steering? |
+| Handle questions | Grill me on Fall #26 as first negative under NSDA procedure. Ask one question at a time. |
+| Check evidence | Check my Spring #17 speech. Did I present a claim in the preamble as a requirement? |
 | Practice chairing | Give me a TFA presiding officer scenario. Wait for my ruling before explaining. |
 
 ## The speech method
@@ -53,12 +59,14 @@ Akash’s six sections keep the speech focused on a single argument.
 | OUTCOME | How are people likely to respond, and what evidence supports that prediction? |
 | IMPACT | Who is better off if the bill passes or fails? |
 
-## Inside version 2.0.0
+## Inside version 2.1.0
 
-The plugin includes 30 Fall 2026 TFA items with school attribution, six fictional exercises, TFA and NSDA procedure guides, direct questioning, evidence checks and practice ballots. The materials draw on Akash’s original preparation and his ASCEND Lab 4 notes. The original student PDFs are excluded.
+The plugin includes 20 Spring 2027 and 30 Fall 2026 TFA items with school attribution, six fictional exercises, TFA and NSDA procedure guides, direct questioning, evidence checks and practice ballots. The materials draw on Akash’s original preparation and his ASCEND Lab 4 notes. The original student PDFs are excluded.
 
-**File integrity** · 28,815 bytes  
-**SHA256** · `96db5b5966e991ae092bc56580acfc881a478b27e133ad42608525150dc188a5`
+**File integrity** · 35,844 bytes  
+**SHA256** · `3e28f9e89173cffe4c5a26ce737ead0d21aee029a330de25f2c288a9ad879dd1`
+
+[Download the previous version 2.0.0](https://debate-iq.easy-snow-7847.chatgpt.site/Debate-IQ.zip) for Fall 2026 only.
 
 ## Responsible practice
 
