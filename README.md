@@ -1,75 +1,70 @@
 <p align="center">
-  <img src="https://debate-iq.easy-snow-7847.chatgpt.site/mark.svg" width="72" height="72" alt="Debate IQ">
+  <a href="https://debate-iq.easy-snow-7847.chatgpt.site/"><img src="https://debate-iq.easy-snow-7847.chatgpt.site/mark.svg" width="76" height="76" alt="Debate IQ logo"></a>
 </p>
 
 <h1 align="center">Debate IQ</h1>
 
-<p align="center"><strong>Created by Akash Dravidam</strong></p>
-
-<p align="center">A Congressional Debate coach for ChatGPT. Work through legislation, defend a position under questioning and revise your speech after a practice ballot.</p>
-
 <p align="center">
-  <a href="https://debate-iq.easy-snow-7847.chatgpt.site/"><strong>Visit the website</strong></a> &nbsp; · &nbsp;
-  <a href="https://debate-iq.easy-snow-7847.chatgpt.site/#practice">Try a drill</a> &nbsp; · &nbsp;
-  <a href="https://debate-iq.easy-snow-7847.chatgpt.site/Debate-IQ-2.1.0.zip"><strong>Download v2.1.0</strong></a>
+  <strong>Spring 2027 · Texas Forensic Association Congressional Debate</strong><br>
+  Created by Akash Dravidam
 </p>
 
-## Spring 2027 is here
+<p align="center">
+  <a href="https://debate-iq.easy-snow-7847.chatgpt.site/"><strong>Open Debate IQ</strong></a> ·
+  <a href="SPRING-2027.md">Read all 20 briefs</a> ·
+  <a href="https://debate-iq-docket.easy-snow-7847.chatgpt.site/walkthrough">Watch the lookup demo</a>
+</p>
 
-Choose from **20 Spring 2027** and **30 Fall 2026** Texas Forensic Association items. [Browse the new docket](https://debate-iq.easy-snow-7847.chatgpt.site/#docket) or [read the Spring briefs on GitHub](SPRING-2027.md). Each brief credits the submitting school and gives the PDF page, the proposal, both sides and questions to practice.
+## Start with a bill
 
-## Take the floor
+Pick one of the 19 bills or the resolution. Read the original page, then see what each section would change. Each breakdown has three questions to debate, arguments on both sides, sources and a video. You can use the website without an account.
 
-[Try Spring #8](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=8#practice). You support the F.L.O.C.K. Act, which would prohibit automated license plate readers nationwide. You have 30 seconds.
+| What do you want to do? | Where to start |
+| --- | --- |
+| Learn how a round works | [Your first round](https://debate-iq.easy-snow-7847.chatgpt.site/#circuit) |
+| Research a proposal | [Bill breakdowns](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring#bills) |
+| Practice speaking | [Write a speech](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring#drafts) |
+| Run the chamber | [Presiding officer guide](https://debate-iq.easy-snow-7847.chatgpt.site/#po) |
 
-> Why ban a search for one missing child’s car?
+## Try this in 30 seconds
 
-Answer in two sentences. Now [switch to Spring #16](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=16#practice). This proposal has a warrant exception for a specific vehicle or plate. Which part of your first answer still works?
+Should police be able to search license plate records to find a missing child?
 
-The browser drill uses prepared questions and requires no installation. In ChatGPT, Debate IQ uses your answer to choose the next question.
+* [Bill 8](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=8#docket) would ban automated plate readers nationwide.
+* [Bill 16](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=16#docket) would limit police use of certain private networks. Police could still get a warrant for a specific car or plate.
 
-## Install the ChatGPT plugin
+Defend one bill in two sentences. Now switch to the other. Which part of your answer changes?
 
-1. Download [Debate-IQ-2.1.0.zip](https://debate-iq.easy-snow-7847.chatgpt.site/Debate-IQ-2.1.0.zip) and leave it zipped.
-2. Open [Plugins](https://chatgpt.com/plugins) in ChatGPT on the web. Select **Add ZIP file** if your account supports it.
-3. Choose the downloaded file. Open Debate IQ and try a prompt below.
+When you write a speech, start with an opening, make your point and give evidence. Explain what changes, who feels the effects and why that should decide the vote. Rewrite any line you wouldn’t say out loud.
 
-This is a direct download. Use the plugin file linked above, since GitHub’s source archive has a different folder structure. No separate API key or server is required. See [OpenAI’s plugin guide](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) for account availability and import details.
+## How Debate IQ works
 
-## Pick a practice round
+**Website.** The bill guides and practice drafts load in your browser. Your notes, saved bills and edits stay in that browser. Use **Save with sources** to keep a copy of a speech.
 
-| Goal | Try saying |
-| :--- | :--- |
-| Understand a bill | Compare Spring #8 and #16. What could police still do under each? |
-| Give a late speech | Prep Spring #19 affirmative. My teammate covered ownership. What can I add on steering? |
-| Handle questions | Grill me on Fall #26 as first negative under NSDA procedure. Ask one question at a time. |
-| Check evidence | Check my Spring #17 speech. Did I present a claim in the preamble as a requirement? |
-| Practice chairing | Give me a TFA presiding officer scenario. Wait for my ruling before explaining. |
+**ChatGPT tools.** The [docket service](https://debate-iq-docket.easy-snow-7847.chatgpt.site/) runs on a small server called a Worker. The plugin uses two tools through the Model Context Protocol (MCP). Both can only read the docket. `search_tfa_bills` finds matches by topic, school or number. `get_tfa_bill` returns one proposal with its sections, sources and practice questions. The catalog covers Spring 2027. Google News links open a separate search for recent reporting.
 
-## The speech method
+**GitHub.** This repository contains the [student guide](SPRING-2027.md) and a [working example](docket.mjs). The website and Worker are hosted separately on ChatGPT Sites.
 
-Akash’s six sections keep the speech focused on a single argument.
+<details>
+<summary><strong>Run the example with Node.js 20 or newer</strong></summary>
 
-| Section | Question to answer |
-| :--- | :--- |
-| AGD | What opening image will the room remember? |
-| PREREQ | What should decide the vote? |
-| REF/SQOU | What is happening now, and which objection matters most? |
-| ACTION | Which section changes what people must do? |
-| OUTCOME | How are people likely to respond, and what evidence supports that prediction? |
-| IMPACT | Who is better off if the bill passes or fails? |
+From the repository folder, run any of these commands. You won’t need extra packages or an API key. The example sends searches to the public service. Use public topics, school names or item numbers only.
 
-## Inside version 2.1.0
+```sh
+node docket.mjs
+node docket.mjs Flock
+node docket.mjs 16
+node docket.mjs --check
+```
 
-The plugin includes 20 Spring 2027 and 30 Fall 2026 TFA items with school attribution, six fictional exercises, TFA and NSDA procedure guides, direct questioning, evidence checks and practice ballots. The materials draw on Akash’s original preparation and his ASCEND Lab 4 notes. The original student PDFs are excluded.
+The Flock search should find items 8 and 16. The check reads all 20 entries and verifies the question counts, school credits and link formats. It does not visit third party links.
 
-**File integrity** · 35,844 bytes  
-**SHA256** · `3e28f9e89173cffe4c5a26ce737ead0d21aee029a330de25f2c288a9ad879dd1`
+</details>
 
-[Download the previous version 2.0.0](https://debate-iq.easy-snow-7847.chatgpt.site/Debate-IQ.zip) for Fall 2026 only.
+## Corrections
 
-## Responsible practice
+[Report a mistake](https://github.com/akashdravidam/DebateIQ/issues) with the item number, the wording to check and a public source. Leave out names, private notes and student files.
 
-Use this for preparation or debriefing outside competition. Check the [Texas Forensic Association docket](https://texasforensicassociation.com/congress/), your tournament invitation and the applicable rulebook. Review original sources before citing evidence. Practice scores are unofficial. Avoid uploading identifying student information.
+Use Debate IQ for practice outside competition. Check the [TFA docket](https://texasforensicassociation.com/congress/), your tournament rules and the original sources before quoting them. Debate IQ is an independent student project.
 
-Debate IQ is an independent student project. It has no official affiliation with TFA, NSDA, ASCEND or OpenAI.
+[Support](https://debate-iq-docket.easy-snow-7847.chatgpt.site/support) · [Privacy](https://debate-iq-docket.easy-snow-7847.chatgpt.site/privacy) · [Terms](https://debate-iq-docket.easy-snow-7847.chatgpt.site/terms)
