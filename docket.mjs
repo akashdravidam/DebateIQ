@@ -5,6 +5,19 @@
 import assert from 'node:assert/strict';
 
 const endpoint = 'https://debate-iq-docket.easy-snow-7847.chatgpt.site/api/tfa';
+const site = 'https://debate-iq.debateiqapp.workers.dev';
+
+function practiceLinks(number) {
+  if (!Number.isInteger(number) || number < 1 || number > 20) {
+    throw new Error('Choose a number from 1 to 20.');
+  }
+  return {
+    page: site + '/spring/' + String(number).padStart(2, '0') + '.png',
+    guide: site + '/?season=spring&item=' + number + '#docket',
+    practice: site + '/?mode=2&bill=' + number + '#coach',
+  };
+}
+
 const usage = 'Usage: node docket.mjs [public topic | school | item number | --check]';
 let nextId = 0;
 
@@ -55,7 +68,10 @@ async function checkDocket() {
     assert.ok(bill.sections.length > 0);
     assert.equal(bill.debates.length, 3);
     assert.ok(bill.debates.every(d => d.question && d.affirmative && d.negative));
-    const urls = [bill.guide, bill.original_page, bill.video.url, ...bill.debates.map(d => d.source.url)];
+    const links = practiceLinks(item.number);
+    assert.equal(new URL(links.practice).searchParams.get('bill'), String(item.number));
+    assert.equal(new URL(links.guide).searchParams.get('item'), String(item.number));
+    const urls = [...Object.values(links), bill.guide, bill.original_page, bill.video.url, ...bill.debates.map(d => d.source.url)];
     for (const url of urls) assert.equal(new URL(url).protocol, 'https:');
   }
   console.log('Passed: 20 proposals, 60 debate questions and both Flock results.');
@@ -66,18 +82,19 @@ async function main(input) {
   if (input === '--help') return console.log(usage);
   if (/^\d+$/.test(input)) {
     const number = Number(input);
-    if (number < 1 || number > 20) throw new Error('Choose a number from 1 to 20.');
+    const links = practiceLinks(number);
     const bill = await getBill(number);
     console.log(bill.number + '. ' + bill.title, '(' + bill.school + ')');
     console.log(bill.proposal);
-    console.log('Original page ' + bill.page, bill.original_page);
+    console.log('Original page ' + bill.page, links.page);
     for (const debate of bill.debates) {
       console.log('\n' + debate.question);
       console.log('For:', debate.affirmative);
       console.log('Against:', debate.negative);
       console.log('Source:', debate.source.pub, debate.source.url);
     }
-    console.log('\nFull guide:', bill.guide);
+    console.log('\nFull guide:', links.guide);
+    console.log('Practice this bill:', links.practice);
     return;
   }
 
