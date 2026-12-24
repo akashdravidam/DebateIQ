@@ -25,7 +25,7 @@ These are student proposals. The summaries and practice arguments are written fo
 
 ## 1. Lebanon reconstruction
 
-Bellaire High School · [Original page 2](https://debate-iq.easy-snow-7847.chatgpt.site/spring/01.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=1#docket)
+Bellaire High School · [Original page 2](https://debate-iq.debateiqapp.workers.dev/spring/01.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=1#docket)
 
 Sections 1, 3 and 4 would send $250 million a year for three years through Lebanon’s rebuilding council. Starting July 1, 2027, the US State Department would pay for repairs to public facilities damaged by fighting.
 
@@ -38,7 +38,7 @@ Sections 1, 3 and 4 would send $250 million a year for three years through Leban
 
 ## 2. Noncompete clauses
 
-Flower Mound High School · [Original page 3](https://debate-iq.easy-snow-7847.chatgpt.site/spring/02.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=2#docket)
+Flower Mound High School · [Original page 3](https://debate-iq.debateiqapp.workers.dev/spring/02.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=2#docket)
 
 Sections 1 to 4 would end current and future noncompete agreements, including those for contractors and interns. Workers could join a competitor or start a business. Employers would have 90 days after passage to notify workers. The rule starts January 1, 2028, with a $10,000 fine per affected worker.
 
@@ -51,7 +51,7 @@ Sections 1 to 4 would end current and future noncompete agreements, including th
 
 ## 3. Department of Artificial Intelligence
 
-Sandra Day O’Connor High School · [Original page 4](https://debate-iq.easy-snow-7847.chatgpt.site/spring/03.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=3#docket)
+Sandra Day O’Connor High School · [Original page 4](https://debate-iq.debateiqapp.workers.dev/spring/03.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=3#docket)
 
 Sections 1 to 3 would give a new federal AI department $1 billion to get started, $5 billion for subsidies, $3 billion for cybersecurity and $3 billion for oversight. Section 3D requires reports to Congress every three months. The start date is October 1, 2027.
 
@@ -64,7 +64,7 @@ Sections 1 to 3 would give a new federal AI department $1 billion to get started
 
 ## 4. Water Conservation Act
 
-Chapin High School · [Original page 5](https://debate-iq.easy-snow-7847.chatgpt.site/spring/04.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=4#docket)
+Chapin High School · [Original page 5](https://debate-iq.debateiqapp.workers.dev/spring/04.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=4#docket)
 
 Sections 1 to 3 let the Environmental Protection Agency set water rules. State and local officials would help check that people follow them. Towns can teach people to save water and limit water use during a drought. The start date is July 1, 2027.
 
@@ -77,7 +77,7 @@ Sections 1 to 3 let the Environmental Protection Agency set water rules. State a
 
 ## 5. Institutional homebuyers
 
-The Village School · [Original page 6](https://debate-iq.easy-snow-7847.chatgpt.site/spring/05.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=5#docket)
+The Village School · [Original page 6](https://debate-iq.debateiqapp.workers.dev/spring/05.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=5#docket)
 
 Sections 1 to 3 would stop businesses that own more than 50 homes from buying more detached houses for one family. Starting January 1, 2027, those businesses would have to sell 20% of covered homes each year to individuals or housing nonprofits until they sell them all. The fine is half the affected home’s value.
 
@@ -90,7 +90,7 @@ Sections 1 to 3 would stop businesses that own more than 50 homes from buying mo
 
 ## 6. CRISPR research initiative
 
-Tascosa High School · [Original page 7](https://debate-iq.easy-snow-7847.chatgpt.site/spring/06.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=6#docket)
+Tascosa High School · [Original page 7](https://debate-iq.debateiqapp.workers.dev/spring/06.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=6#docket)
 
 Sections 1 to 3 would provide $2.5 billion a year for research into inherited diseases and access to genetic services. CRISPR is a way to edit DNA. The National Institutes of Health would run the program, a board would review safety and ethics, and centers would need yearly approval. The program starts January 1, 2028.
 
@@ -103,7 +103,7 @@ Sections 1 to 3 would provide $2.5 billion a year for research into inherited di
 
 ## 7. Rest on extended shifts
 
-Freeman High School · [Original page 8](https://debate-iq.easy-snow-7847.chatgpt.site/spring/07.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=7#docket)
+Freeman High School · [Original page 8](https://debate-iq.debateiqapp.workers.dev/spring/07.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=7#docket)
 
 Sections 1 to 3 cover shifts longer than eight hours outside elementary, middle and high schools. After at least four hours, workers could take 30 minutes of unpaid rest, sleep or decline without penalty. Employers must record refusals. Each violation costs $5,000 per worker. The rule starts January 1, 2027.
 
@@ -116,7 +116,7 @@ Sections 1 to 3 cover shifts longer than eight hours outside elementary, middle 
 
 ## 8. F.L.O.C.K. Act of 2027
 
-Alief Kerr High School · [Original page 9](https://debate-iq.easy-snow-7847.chatgpt.site/spring/08.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=8#docket)
+Alief Kerr High School · [Original page 9](https://debate-iq.debateiqapp.workers.dev/spring/08.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=8#docket)
 
 Sections 1 to 5 would ban making, selling, installing or using automated license plate readers nationwide after 180 days. These systems link details about a car to a time and place. Each violation would cost a US company $750,000 or a police agency $50,000.
 
@@ -129,7 +129,7 @@ Sections 1 to 5 would ban making, selling, installing or using automated license
 
 ## 9. Coast Guard patrols
 
-The Village School · [Original page 10](https://debate-iq.easy-snow-7847.chatgpt.site/spring/09.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=9#docket)
+The Village School · [Original page 10](https://debate-iq.debateiqapp.workers.dev/spring/09.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=9#docket)
 
 Sections 1 to 3 would send the Coast Guard to protect shipping near Hormuz, Bab el Mandeb and Malacca under written agreements with regional partners. Homeland Security would report to Congress every 180 days. The start date is January 1, 2027.
 
@@ -142,7 +142,7 @@ Sections 1 to 3 would send the Coast Guard to protect shipping near Hormuz, Bab 
 
 ## 10. FEED America
 
-Westside High School · [Original page 11](https://debate-iq.easy-snow-7847.chatgpt.site/spring/10.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=10#docket)
+Westside High School · [Original page 11](https://debate-iq.debateiqapp.workers.dev/spring/10.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=10#docket)
 
 Sections 1 to 3 allow $2 billion a year for five years. The Agriculture Department would help stores and community groups. People who get food aid through SNAP could get up to $30 each month to match what they spend on certain fruits and vegetables. The Transportation Department would help pay for rides. The program starts October 1, 2027.
 
@@ -155,7 +155,7 @@ Sections 1 to 3 allow $2 billion a year for five years. The Agriculture Departme
 
 ## 11. Nuclear Waste Reclamation Act
 
-Tascosa High School · [Original page 12](https://debate-iq.easy-snow-7847.chatgpt.site/spring/11.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=11#docket)
+Tascosa High School · [Original page 12](https://debate-iq.debateiqapp.workers.dev/spring/11.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=11#docket)
 
 Sections 1 and 3 would spend $1 billion each year on research into reusing spent nuclear fuel. The Energy Department and Nuclear Regulatory Commission would oversee it. Officials would have a year after passage to write loan rules. The text skips Section 4. Section 5 sets the start date for January 1, 2029.
 
@@ -168,7 +168,7 @@ Sections 1 and 3 would spend $1 billion each year on research into reusing spent
 
 ## 12. Conditional trade with Ethiopia
 
-Bellaire High School · [Original page 13](https://debate-iq.easy-snow-7847.chatgpt.site/spring/12.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=12#docket)
+Bellaire High School · [Original page 13](https://debate-iq.debateiqapp.workers.dev/spring/12.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=12#docket)
 
 Sections 1 to 3 explain how Ethiopia could get back trade benefits under a US law called the African Growth and Opportunity Act. US trade and foreign affairs officials would check progress on human rights twice a year. Congress makes the final decision. The start date is January 1, 2027.
 
@@ -181,7 +181,7 @@ Sections 1 to 3 explain how Ethiopia could get back trade benefits under a US la
 
 ## 13. Combat eligibility for benefits
 
-Jack C. Hays High School · [Original page 14](https://debate-iq.easy-snow-7847.chatgpt.site/spring/13.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=13#docket)
+Jack C. Hays High School · [Original page 14](https://debate-iq.debateiqapp.workers.dev/spring/13.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=13#docket)
 
 Sections 1 and 2 limit certain education, job training and home loan benefits to people who fought an enemy directly. Section 3A also refers to today’s rules for getting help. The change would start January 1, 2028.
 
@@ -194,7 +194,7 @@ Sections 1 and 2 limit certain education, job training and home loan benefits to
 
 ## 14. Social Security retirement age
 
-Episcopal High School, Houston/Bellaire · [Original page 15](https://debate-iq.easy-snow-7847.chatgpt.site/spring/14.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=14#docket)
+Episcopal High School, Houston/Bellaire · [Original page 15](https://debate-iq.debateiqapp.workers.dev/spring/14.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=14#docket)
 
 Sections 1 and 4 would raise the age for full Social Security benefits from 67 to 69 for citizens born in 1961 or later. The age would go up two months each year starting in 2028. The bill says the change would be complete by 2040. People could still claim smaller payments early.
 
@@ -207,7 +207,7 @@ Sections 1 and 4 would raise the age for full Social Security benefits from 67 t
 
 ## 15. Federal AI Liability (FAIL) Act
 
-Flower Mound High School · [Original page 16](https://debate-iq.easy-snow-7847.chatgpt.site/spring/15.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=15#docket)
+Flower Mound High School · [Original page 16](https://debate-iq.debateiqapp.workers.dev/spring/15.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=15#docket)
 
 Sections 1 to 3 let people seek payment for harm caused by certain AI systems that act on their own. Passing a yearly safety check may protect the company from some extra penalties. It could still have to cover actual losses. The rule starts January 1, 2027.
 
@@ -220,7 +220,7 @@ Sections 1 to 3 let people seek payment for harm caused by certain AI systems th
 
 ## 16. Flock Safety camera restrictions
 
-Westlake High School · [Original page 17](https://debate-iq.easy-snow-7847.chatgpt.site/spring/16.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=16#docket)
+Westlake High School · [Original page 17](https://debate-iq.debateiqapp.workers.dev/spring/16.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=16#docket)
 
 Sections 1 and 3 would limit police use of Flock Safety and similar private networks after 180 days. Federal agents couldn’t ask another agency to get around the rule. Federal criminal courts couldn’t use evidence obtained in violation of it. Police could still get a warrant based on probable cause for a specific car or plate.
 
@@ -233,7 +233,7 @@ Sections 1 and 3 would limit police use of Flock Safety and similar private netw
 
 ## 17. Property tax rebate resolution
 
-Jack C. Hays High School · [Original page 18](https://debate-iq.easy-snow-7847.chatgpt.site/spring/17.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=17#docket)
+Jack C. Hays High School · [Original page 18](https://debate-iq.debateiqapp.workers.dev/spring/17.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=17#docket)
 
 This resolution asks Congress to support a federal property tax rebate for buyers who could qualify for a mortgage if the bank left out property taxes. The 15% figure appears in the explanation. The resolution sets no payment amount, budget or start date.
 
@@ -246,7 +246,7 @@ This resolution asks Congress to support a federal property tax rebate for buyer
 
 ## 18. Children’s Health Security Act
 
-Alief Kerr High School · [Original page 19](https://debate-iq.easy-snow-7847.chatgpt.site/spring/18.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=18#docket)
+Alief Kerr High School · [Original page 19](https://debate-iq.debateiqapp.workers.dev/spring/18.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=18#docket)
 
 Sections 1 to 3 cover care a child needs, including dental, vision and mental health care. Public and private health plans would pay the whole bill for US citizens through age 17. The Department of Health and Human Services would check that insurers follow the rule starting December 25, 2027.
 
@@ -259,7 +259,7 @@ Sections 1 to 3 cover care a child needs, including dental, vision and mental he
 
 ## 19. Pharmacy benefit manager ownership
 
-Westlake High School · [Original page 20](https://debate-iq.easy-snow-7847.chatgpt.site/spring/19.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=19#docket)
+Westlake High School · [Original page 20](https://debate-iq.debateiqapp.workers.dev/spring/19.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=19#docket)
 
 Sections 1 to 3 cover companies that manage the medicine part of a health plan. They couldn’t own or control a pharmacy or hold a financial stake in one. They’d get three years from October 1, 2027 to sell. After that, the Federal Trade Commission could fine them up to $100,000 a day.
 
@@ -272,7 +272,7 @@ Sections 1 to 3 cover companies that manage the medicine part of a health plan. 
 
 ## 20. Distracted driving detection
 
-Episcopal High School, Houston/Bellaire · [Original page 21](https://debate-iq.easy-snow-7847.chatgpt.site/spring/20.png) · [Full breakdown](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=20#docket)
+Episcopal High School, Houston/Bellaire · [Original page 21](https://debate-iq.debateiqapp.workers.dev/spring/20.png) · [Full breakdown](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=20#docket)
 
 Sections 1 to 3 apply to newly made vehicles sold in the US starting January 1, 2028. The car must detect the driver using a device while moving. Hands free systems are allowed. Federal road safety officials would check carmakers’ work.
 
