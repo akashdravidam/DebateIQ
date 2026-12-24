@@ -1,49 +1,59 @@
 <p align="center">
-  <a href="https://debate-iq.easy-snow-7847.chatgpt.site/"><img src="https://debate-iq.easy-snow-7847.chatgpt.site/mark.svg" width="76" height="76" alt="Debate IQ logo"></a>
+  <a href="https://debate-iq.debateiqapp.workers.dev/"><img src="https://debate-iq.debateiqapp.workers.dev/mark.svg" width="76" height="76" alt="Debate IQ logo"></a>
 </p>
 
 <h1 align="center">Debate IQ</h1>
 
 <p align="center">
-  <strong>Spring 2027 · Texas Forensic Association Congressional Debate</strong><br>
+  Practice a speech, hear where you rushed, and try that part again.<br>
   Created by Akash Dravidam
 </p>
 
 <p align="center">
-  <a href="https://debate-iq.easy-snow-7847.chatgpt.site/"><strong>Open Debate IQ</strong></a> ·
-  <a href="SPRING-2027.md">Read all 20 briefs</a> ·
-  <a href="https://debate-iq-docket.easy-snow-7847.chatgpt.site/walkthrough">Watch the lookup demo</a>
+  <a href="https://debate-iq.debateiqapp.workers.dev/"><strong>Open Debate IQ</strong></a> ·
+  <a href="https://debate-iq.debateiqapp.workers.dev/#coach">Record a speech</a> ·
+  <a href="https://debate-iq.debateiqapp.workers.dev/#rounds">Plan a round</a> ·
+  <a href="SPRING-2027.md">Spring 2027 Congress</a>
 </p>
 
-## Start with a bill
+## Try it in a minute
 
-Pick one of the 19 bills or the resolution. Read the original page, then see what each section would change. Each breakdown has three questions to debate, arguments on both sides, sources and a video. You can use the website without an account.
+Imagine your school is about to cut the late bus. You have 30 seconds to tell the principal why it matters. Record your answer, then play it back. Can you hear the moment you got to your point?
 
-| What do you want to do? | Where to start |
+Try it again. Start with the student who would have to quit debate practice. Pause before you explain why. Compare the two takes and keep the opening that sounds like you.
+
+## What are you practicing?
+
+Debate IQ is free to try without an account. Pick from 24 speaking settings, including everyday conversations, interviews, presentations, speech events and debate.
+
+| I want to… | Start here |
 | --- | --- |
-| Learn how a round works | [Your first round](https://debate-iq.easy-snow-7847.chatgpt.site/#circuit) |
-| Research a proposal | [Bill breakdowns](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring#bills) |
-| Practice speaking | [Write a speech](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring#drafts) |
-| Run the chamber | [Presiding officer guide](https://debate-iq.easy-snow-7847.chatgpt.site/#po) |
+| Get ready for an interview | [Practice an answer](https://debate-iq.debateiqapp.workers.dev/?mode=8#coach) and listen for places where you speed up. |
+| Present to my class | [Open my slides](https://debate-iq.debateiqapp.workers.dev/?tool=slides#coach) and rehearse with a time goal. |
+| Review a video from my phone | [Choose a video](https://debate-iq.debateiqapp.workers.dev/?tool=video#coach) and replay the parts you want to improve. |
+| Practice with a new topic | [Draw an impromptu prompt](https://debate-iq.debateiqapp.workers.dev/?mode=4#coach) or [start extemp prep](https://debate-iq.debateiqapp.workers.dev/?mode=3#coach). |
+| Get ready for Congress | [Find a bill](https://debate-iq.debateiqapp.workers.dev/?season=spring#bills), read both sides and try a timed speech. |
+| Practice against another team | [Plan a round](https://debate-iq.debateiqapp.workers.dev/#rounds) and invite the people you want to practice with. |
 
-## Try this in 30 seconds
+The timer follows the event you choose. Turn on the camera if you want feedback on movement. You can also use **Ask IQ** for help with your practice. Use the feedback to pick one thing to try on your next take.
 
-Should police be able to search license plate records to find a missing child?
+## What gets saved?
 
-* [Bill 8](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=8#docket) would ban automated plate readers nationwide.
-* [Bill 16](https://debate-iq.easy-snow-7847.chatgpt.site/?season=spring&item=16#docket) would limit police use of certain private networks. Police could still get a warrant for a specific car or plate.
+Open [My profile](https://debate-iq.debateiqapp.workers.dev/#signin) to see your account, recordings and rounds. Google sign in is in testing. If you sign in with Google, the menu can show your name and photo. You can add a photo to a local profile too.
 
-Defend one bill in two sentences. Now switch to the other. Which part of your answer changes?
+To keep a history, use a local profile and choose **Save to history** after you practice. Saved audio is encrypted in that browser. It won’t follow you to a different device. Download a copy before you clear your browser data. [Read the privacy details](https://debate-iq.debateiqapp.workers.dev/#privacy).
 
-When you write a speech, start with an opening, make your point and give evidence. Explain what changes, who feels the effects and why that should decide the vote. Rewrite any line you wouldn’t say out loud.
+## Spring 2027 Congress
 
-## How Debate IQ works
+The [student guide](SPRING-2027.md) covers all 20 proposals on the Texas Forensic Association docket. Each brief links to the original page and a breakdown with three questions, arguments on both sides, sources and a video.
 
-**Website.** The bill guides and practice drafts load in your browser. Your notes, saved bills and edits stay in that browser. Use **Save with sources** to keep a copy of a speech.
+**Should police be able to search plate records to find a missing child?** [Bill 8](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=8#docket) would ban automated license plate readers nationwide. [Bill 16](https://debate-iq.debateiqapp.workers.dev/?season=spring&item=16#docket) would still let police get a warrant for a specific car or plate. Decide whether that exception changes your vote, then [practice your case on Bill 8](https://debate-iq.debateiqapp.workers.dev/?mode=2&bill=8#coach).
 
-**ChatGPT tools.** The [docket service](https://debate-iq-docket.easy-snow-7847.chatgpt.site/) runs on a small server called a Worker. The plugin uses two tools through the Model Context Protocol (MCP). Both can only read the docket. `search_tfa_bills` finds matches by topic, school or number. `get_tfa_bill` returns one proposal with its sections, sources and practice questions. The catalog covers Spring 2027. Google News links open a separate search for recent reporting.
+## What’s in this repository?
 
-**GitHub.** This repository contains the [student guide](SPRING-2027.md) and a [working example](docket.mjs). The website and Worker are hosted separately on ChatGPT Sites.
+The Debate IQ website runs on Cloudflare. This public repository contains the [Congress guide](SPRING-2027.md) and a [small JavaScript example](docket.mjs) that reads the separate [docket service](https://debate-iq-docket.easy-snow-7847.chatgpt.site/).
+
+The example calls two read only tools through the Model Context Protocol (MCP). `search_tfa_bills` finds proposals by school, topic or number. `get_tfa_bill` returns a proposal, its sections and its sources. Enter a bill number to get direct links to the original page, full guide and timed practice.
 
 <details>
 <summary><strong>Run the example with Node.js 20 or newer</strong></summary>
@@ -67,4 +77,4 @@ The Flock search should find items 8 and 16. The check reads all 20 entries and 
 
 Use Debate IQ for practice outside competition. Check the [TFA docket](https://texasforensicassociation.com/congress/), your tournament rules and the original sources before quoting them. Debate IQ is an independent student project.
 
-[Support](https://debate-iq-docket.easy-snow-7847.chatgpt.site/support) · [Privacy](https://debate-iq-docket.easy-snow-7847.chatgpt.site/privacy) · [Terms](https://debate-iq-docket.easy-snow-7847.chatgpt.site/terms)
+[Docket support](https://debate-iq-docket.easy-snow-7847.chatgpt.site/support) · [Website privacy](https://debate-iq.debateiqapp.workers.dev/#privacy) · [Docket terms](https://debate-iq-docket.easy-snow-7847.chatgpt.site/terms)
