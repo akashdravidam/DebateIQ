@@ -1,4 +1,4 @@
-// Debate IQ | Spring 2027 TFA Congress
+// Speakapella | Spring 2027 TFA Congress
 // Created by Akash Dravidam
 // Run with Node.js 20 or newer. No packages or API key required.
 
@@ -112,6 +112,6 @@ async function main(input) {
 try {
   await main(process.argv.slice(2).join(' ').trim());
 } catch (error) {
-  console.error('Debate IQ:', error.message);
+  console.error('Speakapella:', error.message);
   process.exitCode = 1;
 }
