@@ -4,7 +4,7 @@
 
 Choose a topic, read the original page and try answering the question for your side. Then switch sides. Each full breakdown includes section notes, three questions to debate and links to evidence.
 
-These are student proposals. The summaries and practice arguments are written for Debate IQ. Check the [TFA Congress page](https://texasforensicassociation.com/congress/) and your tournament packet for the exact wording. Page numbers count the cover as page 1.
+These are student proposals. The summaries and practice arguments are written for Speakapella. Check the [TFA Congress page](https://texasforensicassociation.com/congress/) and your tournament packet for the exact wording. Page numbers count the cover as page 1.
 
 ## Topics
 
